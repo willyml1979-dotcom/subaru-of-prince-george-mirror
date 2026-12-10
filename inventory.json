@@ -1,7 +1,7 @@
 {
   "dealership": "Subaru Of Prince George",
-  "generated_at": "2026-11-18T20:28:12",
-  "vehicle_count": 139,
+  "generated_at": "2026-12-10T07:18:05",
+  "vehicle_count": 127,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -477,17 +477,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Crosstrek Hybrid Hybrid Limited | AWD | 360 Camera | Navigation",
-      "vin": "JF2GUSND9T8294337",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/83b58683cb32.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid Hybrid",
-      "condition": "new",
-      "price": 47010.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Crosstrek Limited | AWD | Navigation | Power Sunroof",
       "vin": "JF2GUHNCXT8267822",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/35736dac45e5.html",
@@ -543,28 +532,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Premier | AWD | Navigation | Power Sunroof",
-      "vin": "JF2SLDTC0TH461333",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/a665b347eeeb.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 52110.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Premier | AWD | Manager's Special!",
-      "vin": "JF2SLDTC8TH462536",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/952e76f810cb.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 48599.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Limited | AWD | Navigation | Power Moonroof",
       "vin": "JF2SLDRC4TH467482",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/5120d30f1d8e.html",
@@ -617,17 +584,6 @@
       "model": "Forester",
       "condition": "new",
       "price": 50110.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Limited | AWD | Navigation | Power Moonroof",
-      "vin": "JF2SLDRC6TH467581",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/f7e73fe117de.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 45990.0,
       "price_currency": "CAD"
     },
     {
@@ -730,17 +686,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Hybrid Premier | AWD | Navigation | Moonroof",
-      "vin": "JF2SLSTD7TH474920",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/5803ddccc2ed.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester Hybrid",
-      "condition": "new",
-      "price": 53110.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Limited | AWD | Navigation | Power Moonroof",
       "vin": "JF2SLDRC5TH474912",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/00f7d179aa6e.html",
@@ -771,28 +716,6 @@
       "model": "Forester",
       "condition": "new",
       "price": 48110.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Hybrid Premier | AWD | Navigation | Moonroof",
-      "vin": "JF2SLSTD3TH469312",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/5fc81536c2d7.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester Hybrid",
-      "condition": "new",
-      "price": 55110.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Premier | AWD | Navigation | Moonroof",
-      "vin": "JF2SLDTC0TH476477",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/4416d159e904.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 52110.0,
       "price_currency": "CAD"
     },
     {
@@ -983,28 +906,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Convenience | AWD | Heated Front Seats",
-      "vin": "JF2SLDAC8TH480716",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/c8b85d12d36b.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 36490.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Touring | AWD | Heated Front Seats | Moonroof",
-      "vin": "JF2SLDDC0TH480740",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/df7834e3f083.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 41490.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Hybrid Premier | AWD | Navigation | Moonroof",
       "vin": "JF2SLSTD9TH483280",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/43a3cad3ce78.html",
@@ -1034,7 +935,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 45990.0,
+      "price": 47360.0,
       "price_currency": "CAD"
     },
     {
@@ -1045,7 +946,7 @@
       "make": "Subaru",
       "model": "Forester Hybrid",
       "condition": "new",
-      "price": 50990.0,
+      "price": 53610.0,
       "price_currency": "CAD"
     },
     {
@@ -1056,7 +957,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 36490.0,
+      "price": 34240.0,
       "price_currency": "CAD"
     },
     {
@@ -1067,7 +968,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 47990.0,
+      "price": 49860.0,
       "price_currency": "CAD"
     },
     {
@@ -1078,18 +979,7 @@
       "make": "Subaru",
       "model": "Forester Hybrid",
       "condition": "new",
-      "price": 50990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Convenience | AWD | Heated Front Seats",
-      "vin": "JF2SLDAC3TH483197",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/2a418860bf90.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 36490.0,
+      "price": 53610.0,
       "price_currency": "CAD"
     },
     {
@@ -1100,7 +990,7 @@
       "make": "Subaru",
       "model": "Forester Hybrid",
       "condition": "new",
-      "price": 50990.0,
+      "price": 53610.0,
       "price_currency": "CAD"
     },
     {
@@ -1111,7 +1001,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 45990.0,
+      "price": 43240.0,
       "price_currency": "CAD"
     },
     {
@@ -1122,40 +1012,40 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 43990.0,
+      "price": 45860.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Premier XT | AWD | Nav | Heated/Cooled Seats",
-      "vin": "JF2BURJD2TY595346",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/4cfdc59e1d15.html",
+      "name": "2026 Subaru Forester Touring | AWD | Heated Front Seats | Moonroof",
+      "vin": "JF2SLDDCXTH483905",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/9b09b4bef03b.html",
       "year": 2026,
       "make": "Subaru",
-      "model": "Outback",
+      "model": "Forester",
       "condition": "new",
-      "price": 57610.0,
+      "price": 39240.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Premier XT | AWD | Nav | Heated/Cooled Seats",
-      "vin": "JF2BURJD7TY594581",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/7738630c85cf.html",
+      "name": "2026 Subaru Forester Touring | AWD | Heated Front Seats | Moonroof",
+      "vin": "JF2SLDDC9TH484933",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/899ff52d33c2.html",
       "year": 2026,
       "make": "Subaru",
-      "model": "Outback",
+      "model": "Forester",
       "condition": "new",
-      "price": 57610.0,
+      "price": 39240.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Touring | AWD | Heated Front Seats | Power Sunroof",
-      "vin": "JF2BUPCDXTY602884",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/ddab680562ee.html",
+      "name": "2026 Subaru Forester Sport | AWD | Heated Front Seats | Power Moonroof",
+      "vin": "JF2SLDHCXTH475006",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/b2fb6dc9b323.html",
       "year": 2026,
       "make": "Subaru",
-      "model": "Outback",
+      "model": "Forester",
       "condition": "new",
-      "price": 47310.0,
+      "price": 41740.0,
       "price_currency": "CAD"
     },
     {
@@ -1173,28 +1063,6 @@
       "name": "2026 Subaru Outback Touring | AWD | Heated Front Seats | Power Sunroof",
       "vin": "JF2BUPCDXTY613206",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/c4572653bc5c.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 47310.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Limited XT | AWD | Navigation | Sunroof",
-      "vin": "JF2BURHD7TY613300",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/f8391339fc71.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 54610.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Touring | AWD | Heated Front Seats | Power Sunroof",
-      "vin": "JF2BUPCD4TY614870",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/053aec3fe0d0.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Outback",
@@ -1225,47 +1093,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru WRX Sport | AWD | Manual | Heated Front Seats",
-      "vin": "JF1VBAH66T9818529",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/35ae52911eb2.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "WRX",
-      "condition": "new",
-      "price": 40690.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru WRX GT | AWD | Nav | Harman Kardon Audio",
-      "vin": "JF1VBAV66T8818511",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/c99893e2e958.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "WRX",
-      "condition": "new",
-      "price": 55305.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru WRX Sport | AWD | Manual | Heated Front Seats",
-      "vin": "JF1VBAH65T9818571",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/83f42890c812.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "WRX",
-      "condition": "new",
-      "price": 40690.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Onyx | AWD | Heated Front Seats | Sunroof",
-      "vin": "JF2GUHFC4V8201882",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/83fab729776e.html",
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Onyx | AWD | Heated Front Seats | Sunroof",
+      "vin": "JF2GUSGD0V8207909",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/6dbc60e27faa.html",
       "year": 2027,
       "make": "Subaru",
-      "model": "Crosstrek",
+      "model": "Crosstrek Hybrid Hybrid",
       "condition": "new",
-      "price": 42010.0,
+      "price": 43610.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Onyx | AWD | Heated Front Seats | Nav | Sunroof",
+      "vin": "JF2GUSGD6V8221961",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/79c487c14bb3.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid",
+      "condition": "new",
+      "price": 39790.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Limited | AWD | Nav | Heated Front Seats | Sunroof",
+      "vin": "JF2GUSND2V8218171",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/3a28934488ce.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid",
+      "condition": "new",
+      "price": 42990.0,
       "price_currency": "CAD"
     },
     {
@@ -1302,17 +1159,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Crosstrek Convenience | AWD | Heated Front Seats",
-      "vin": "JF2GUHBC0V8203912",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/ce1f264824ef.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 33190.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Subaru Crosstrek Touring | AWD | Heated Front Seats/Steering Wheel",
       "vin": "JF2GUHDCXV8207964",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/5403e8e73198.html",
@@ -1321,28 +1167,6 @@
       "model": "Crosstrek",
       "condition": "new",
       "price": 40510.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx | AWD | Heated Front Seats | Sunroof",
-      "vin": "JF2GUSGD0V8207909",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/11cf2280cf0b.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 43610.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Convenience | AWD | Heated Front Seats",
-      "vin": "JF2GUHBC4V8207347",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/c62dc27290ba.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 33190.0,
       "price_currency": "CAD"
     },
     {
@@ -1357,39 +1181,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Crosstrek Limited | AWD | Navigation | Power Sunroof",
-      "vin": "JF2GUHNC9V8207680",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/dc36a4c87f7e.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 45110.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx | AWD | Heated Front Seats | Sunroof",
-      "vin": "JF2GUSGD6V8207963",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/6729c34ecf5a.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 43910.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Convenience | AWD | Heated Front Seats",
-      "vin": "JF2GUHBC2V8207055",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/14e7c0832541.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 33190.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Subaru Crosstrek Onyx | AWD | Heated Front Seats | Power Sunroof",
       "vin": "JF2GUHFC6V8208560",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/187181612bcc.html",
@@ -1398,17 +1189,6 @@
       "model": "Crosstrek",
       "condition": "new",
       "price": 42010.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Onyx | AWD | Heated Front Seats | Power Sunroof",
-      "vin": "JF2GUHFC9V8213039",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/9646d4071754.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 38190.0,
       "price_currency": "CAD"
     },
     {
@@ -1423,28 +1203,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx | AWD | Heated Front Seats | Sunroof",
-      "vin": "JF2GUSGD8V8208340",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/290b50ec2aed.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 39490.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Limited | AWD | Navigation | Power Sunroof",
-      "vin": "JF2GUSND1V8212491",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/a0cf43ae4f45.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 42990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Subaru Crosstrek Onyx | AWD | Heated Front Seats | Power Sunroof",
       "vin": "JF2GUHFC8V8212741",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/4ec25cbd55f5.html",
@@ -1456,20 +1214,119 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Trailseeker Limited | AWD | EV | Nav | Heated Front Seats",
-      "vin": "JTMBGAHC2VY002558",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/86afac047561.html",
+      "name": "2027 Subaru Crosstrek Limited | AWD | Navigation | Power Sunroof",
+      "vin": "JF2GUHNC1V8214073",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/0044d12874f2.html",
       "year": 2027,
       "make": "Subaru",
-      "model": "Trailseeker Limited",
+      "model": "Crosstrek",
       "condition": "new",
-      "price": 56590.0,
+      "price": 45110.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Touring | AWD | Heated Front Seats/Steering Wheel",
+      "vin": "JF2GUHDC7V8215827",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/43ef183d2e19.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36390.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Convenience | AWD | Heated Front Seats",
+      "vin": "JF2GUHBC1V8220749",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/f7f3c8df6ea1.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 33190.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Convenience | AWD | Heated Front Seats",
+      "vin": "JF2GUHBC9V8221051",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/30faea03e55a.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 33190.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Onyx | AWD | Heated Front Seats | Sunroof",
+      "vin": "JF2GUHFC8V8221164",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/b34494f704da.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 38190.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Touring | AWD | Heated Front Seats/Steering Wheel",
+      "vin": "JF2GUHDC6V8220744",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/1f99e88a08f3.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36390.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Touring | AWD | Heated Front Seats/Steering Wheel",
+      "vin": "JF2GUHDC5V8220086",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/9134f786cd33.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36390.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Wilderness | AWD | Nav | 360 Cam | Sunroof",
+      "vin": "JF2BURMD2VY460981",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/7c3307e64f3f.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 56910.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Premier XT | AWD| 360 Cam | Nav | Sunroof | Heated/Cooled Seats",
+      "vin": "JF2BURJD9VY454664",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/6269cd2c631f.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 59510.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Premier XT | AWD | 360 Cam | Nav | Sunroof | Heated/Cooled Seats",
+      "vin": "JF2BURJDXVY463941",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/e5042c95208e.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 59510.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Subaru Trailseeker Limited | AWD | EV | Nav | Heated Front Seats",
-      "vin": "JTMBGAHC3VY003217",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/f6900ce9a4ee.html",
+      "vin": "JTMBGAHC2VY002558",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/86afac047561.html",
       "year": 2027,
       "make": "Subaru",
       "model": "Trailseeker Limited",
@@ -1489,17 +1346,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Trailseeker Premier | AWD | EV | Heated/Cooled Seats",
-      "vin": "JTMBGAHC4VY003565",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/ffd1c4792f37.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Trailseeker Premier",
-      "condition": "new",
-      "price": 60590.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Subaru Trailseeker Limited | AWD | EV | Nav | Heated Front Seats",
       "vin": "JTMBGAHC5VY004000",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/5771862b9ee5.html",
@@ -1508,6 +1354,28 @@
       "model": "Trailseeker Limited",
       "condition": "new",
       "price": 56590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Trailseeker Limited | AWD | EV | Nav | Heated Front Seats",
+      "vin": "JTMBGAHC5VY004899",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/559b883cf233.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Trailseeker Limited",
+      "condition": "new",
+      "price": 56590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Trailseeker Premier | AWD | EV | Nav | 360 Cam | Heated/Cooled Seats",
+      "vin": "JTMBGAHC3VY005016",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/new/e4b7e7ef21f5.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Trailseeker Premier",
+      "condition": "new",
+      "price": 60590.0,
       "price_currency": "CAD"
     },
     {
