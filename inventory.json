@@ -1,30 +1,19 @@
 {
   "dealership": "Subaru Of Prince George",
-  "generated_at": "2026-12-10T07:18:05",
-  "vehicle_count": 127,
+  "generated_at": "2026-12-10T15:03:27",
+  "vehicle_count": 129,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "2011 Jeep Patriot North | 4WD | Tow Off The Lot",
-      "vin": "1J4NF2GB7BD149339",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/028179e95b16.html",
-      "year": 2011,
-      "make": "Jeep",
-      "model": "Patriot",
-      "condition": "used",
-      "price": 6995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2013 Ford F-150 ",
+      "name": "2013 Ford F-150 FX4 | 4WD | Tow Off The Lot",
       "vin": "1FTFW1ET7DFB78024",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/628282bfe807.html",
       "year": 2013,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 14995.0,
+      "price": 15995.0,
       "price_currency": "CAD"
     },
     {
@@ -35,7 +24,7 @@
       "make": "Honda",
       "model": "Civic",
       "condition": "used",
-      "price": 13995.0,
+      "price": 12995.0,
       "price_currency": "CAD"
     },
     {
@@ -46,7 +35,51 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 13895.0,
+      "price": 12995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2014 Subaru XV Crosstrek Sport | AWD | Heated Front Seats",
+      "vin": "JF2GPACC7E8215181",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/cd18c933f37c.html",
+      "year": 2014,
+      "make": "Subaru",
+      "model": "XV Crosstrek Sport",
+      "condition": "used",
+      "price": 12995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2014 Subaru XV Crosstrek Limited | AWD | Tow Off The Lot",
+      "vin": "JF2GPAKC7EH208927",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/b190844ff8d1.html",
+      "year": 2014,
+      "make": "Subaru",
+      "model": "XV Crosstrek Limited",
+      "condition": "used",
+      "price": 9995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2014 Volkswagen Tiguan Trendline | AWD | Tow Off The Lot",
+      "vin": "WVGJV3AXXEW566265",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/d03fc7de7b13.html",
+      "year": 2014,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 7995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 Honda Odyssey Touring | Seats 8 | Tow Off The Lot",
+      "vin": "5FNRL5H92GB512983",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/4cf33d27b222.html",
+      "year": 2016,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used",
+      "price": 13995.0,
       "price_currency": "CAD"
     },
     {
@@ -72,28 +105,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 GMC Terrain SLE | FWD | Backup Camera | Keyless Entry",
-      "vin": "2GKALMEK9H6324729",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/e70aa4de5250.html",
-      "year": 2017,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 15395.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Toyota 4Runner SR5 | 4WD | Seats 7 | Nav | Sunroof | Heated Seats",
-      "vin": "JTEBU5JR8H5409770",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/ccd68db66346.html",
-      "year": 2017,
-      "make": "Toyota",
-      "model": "4Runner",
-      "condition": "used",
-      "price": 37895.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Toyota Sequoia Limited | 4WD | Seats 8 | Navigation | Sunroof",
       "vin": "5TDJY5G10HS148389",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/1bbbef8e534b.html",
@@ -112,18 +123,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 19895.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Subaru Forester Limited | AWD | Navigation | Power Moonroof",
-      "vin": "JF2SJESC0JH591610",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/dcc1944fdc89.html",
-      "year": 2018,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 17995.0,
+      "price": 18895.0,
       "price_currency": "CAD"
     },
     {
@@ -160,13 +160,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Subaru Outback",
-      "vin": "4S4BSDTCXK3284072",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/39a91e5e87c0.html",
+      "name": "2019 Subaru Forester Limited | AWD | Navigation | Power Moonroof",
+      "vin": "JF2SKEUCXKH560134",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/f59037d7ee48.html",
       "year": 2019,
       "make": "Subaru",
-      "model": "Outback",
-      "condition": "used"
+      "model": "Forester",
+      "condition": "used",
+      "price": 25995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2020 Honda Civic Sedan Touring | Nav | Remote Start | Sunroof",
@@ -176,7 +178,7 @@
       "make": "Honda",
       "model": "Civic",
       "condition": "used",
-      "price": 23495.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -202,17 +204,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 RAM 1500 Classic Quad Cab Express | 4WD | Remote Start | Heated Front Seats",
-      "vin": "1C6RR7FG6MS581726",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/eab20240b44a.html",
-      "year": 2021,
-      "make": "RAM",
-      "model": "1500 Classic",
-      "condition": "used",
-      "price": 28895.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Subaru Crosstrek Outdoor | AWD | Heated Front Seats/Steering Wheel",
       "vin": "JF2GTHSC8MH217199",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/f12523db31f7.html",
@@ -224,47 +215,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Subaru Crosstrek Outdoor | AWD | Heated Front Seats/Steering Wheel",
-      "vin": "JF2GTHSCXMH396815",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/8e9b29a3a162.html",
-      "year": 2021,
+      "name": "2022 GMC Sierra 1500 Elevation | 4WD | Remote Start | Heated Front Seats",
+      "vin": "1GTUUCED4NZ584215",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/04e06e9aed72.html",
+      "year": 2022,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 37995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Subaru Crosstrek Outdoor | AWD | Heated Front Seats/Steering Wheel",
+      "vin": "JF2GTHSC9NH218279",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/4f01d5b413c6.html",
+      "year": 2022,
       "make": "Subaru",
       "model": "Crosstrek",
       "condition": "used",
-      "price": 24595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Subaru Forester Touring | AWD | Heated Front Seats | Moonroof",
-      "vin": "JF2SKEJCXMH588118",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/e2a35131951e.html",
-      "year": 2021,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 23995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Nissan Armada Platinum | 4WD | Seats 7 | Nav | Remote Start",
-      "vin": "JN8AY2DB7N9812195",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/1a27d5611121.html",
-      "year": 2022,
-      "make": "Nissan",
-      "model": "Armada",
-      "condition": "used",
-      "price": 42995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Subaru Ascent Touring | AWD | Seats 7 | Heated Seats | Moonroof",
-      "vin": "4S4WMAFD0N3419126",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/2d6e4b5af687.html",
-      "year": 2022,
-      "make": "Subaru",
-      "model": "Ascent",
-      "condition": "used",
-      "price": 34895.0,
+      "price": 26995.0,
       "price_currency": "CAD"
     },
     {
@@ -275,7 +244,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
-      "price": 29895.0,
+      "price": 29695.0,
       "price_currency": "CAD"
     },
     {
@@ -290,6 +259,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Subaru Outback Wilderness | AWD | Heated Front Seats | Sunroof",
+      "vin": "4S4BTHTD0N3204764",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/df21c4700082.html",
+      "year": 2022,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "used",
+      "price": 33995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Ford F-150 Lariat | 4WD | Navigation | Remote Start",
       "vin": "1FTEW1EP6PKF34781",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/4655a2189d96.html",
@@ -297,7 +277,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 53895.0,
+      "price": 53995.0,
       "price_currency": "CAD"
     },
     {
@@ -308,7 +288,7 @@
       "make": "Nissan",
       "model": "Murano",
       "condition": "used",
-      "price": 29895.0,
+      "price": 29695.0,
       "price_currency": "CAD"
     },
     {
@@ -330,7 +310,7 @@
       "make": "Subaru",
       "model": "Outback",
       "condition": "used",
-      "price": 37495.0,
+      "price": 36495.0,
       "price_currency": "CAD"
     },
     {
@@ -341,7 +321,7 @@
       "make": "Chevrolet",
       "model": "Colorado",
       "condition": "used",
-      "price": 49895.0,
+      "price": 49495.0,
       "price_currency": "CAD"
     },
     {
@@ -352,7 +332,18 @@
       "make": "Hyundai",
       "model": "Tucson Hybrid Hybrid",
       "condition": "used",
-      "price": 32995.0,
+      "price": 30995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Subaru Crosstrek Limited | AWD | Navigation | Power Sunroof",
+      "vin": "JF2GUHNC3RH260624",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/8833b56c33d1.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used",
+      "price": 31995.0,
       "price_currency": "CAD"
     },
     {
@@ -374,7 +365,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
-      "price": 34895.0,
+      "price": 34495.0,
       "price_currency": "CAD"
     },
     {
@@ -389,14 +380,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks S | AWD | Backup Camera | Heated Front Seats",
-      "vin": "3N8AP6BB9SL316444",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/a93d57cff3c8.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
+      "name": "2024 Subaru Outback Onyx | AWD | Heated Front/Rear Seats | Sunroof",
+      "vin": "4S4BTDLC8R3270078",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/f3fa6de0825f.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Outback",
       "condition": "used",
-      "price": 23495.0,
+      "price": 34995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Subaru Outback Premier XT | Nav | Heated/Cooled Seats | Sunroof",
+      "vin": "4S4BTHPDXR3203847",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/74bec47f2c3a.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "used",
+      "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Subaru Crosstrek Limited | AWD | Navigation | Power Sunroof",
+      "vin": "JF2GUHNC8SH223929",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/f4fab3ff1adc.html",
+      "year": 2025,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used",
+      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
@@ -433,6 +446,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Subaru Forester Convenience | AWD | Heated Front Seats",
+      "vin": "JF2SLDAC5SH443315",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/0343d425c0ec.html",
+      "year": 2025,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 34995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Subaru Impreza Convenience | AWD | Heated Front Seats",
       "vin": "JF1GUABC3S8303980",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/63aab9134a4d.html",
@@ -462,7 +486,7 @@
       "make": "Subaru",
       "model": "Outback",
       "condition": "used",
-      "price": 45195.0,
+      "price": 45995.0,
       "price_currency": "CAD"
     },
     {

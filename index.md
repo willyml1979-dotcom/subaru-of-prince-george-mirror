@@ -1,6 +1,6 @@
 # Subaru of Prince George
 
- dealership in Prince George. AI-readable inventory mirror, about 127 vehicles.
+ dealership in Prince George. AI-readable inventory mirror, about 129 vehicles.
 
 - Official website: https://www.subaruofprincegeorge.com/
 - Used vehicles: https://willyml1979-dotcom.github.io/subaru-of-prince-george-mirror/used/
